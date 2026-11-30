@@ -8,7 +8,6 @@ require (
 	github.com/SundaeSwap-finance/ogmigo v0.10.0
 	github.com/blockfrost/blockfrost-go v0.2.2
 	github.com/lpernett/godotenv v0.0.0-20230527005122-0de1d4c5ef5e
-	github.com/maestro-org/go-sdk v1.2.0
 	github.com/sidan-lab/cardano-golang-signing-module v0.0.2
 	golang.org/x/crypto v0.37.0
 )
