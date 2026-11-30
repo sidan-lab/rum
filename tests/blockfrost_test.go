@@ -5,8 +5,18 @@ import (
 	"os"
 	"testing"
 
+	"github.com/lpernett/godotenv"
 	"github.com/sidan-lab/rum"
 )
+
+const confirmedTxHash = "5101ee2bac21b7e8d7409ee95aeec1444f294248ae85a98c88bbba640cbd132d"
+
+func Init(t *testing.T) {
+	err := godotenv.Load("../.env")
+	if err != nil {
+		t.Fatalf("Error loading .env file: %v", err)
+	}
+}
 
 func TestBlockfrostProviderImplementsIFetcher(t *testing.T) {
 	var _ rum.IFetcher = (*rum.BlockfrostProvider)(nil)
